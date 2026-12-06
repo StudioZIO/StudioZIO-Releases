@@ -1,0 +1,100 @@
+# StudioZIO Novyra 1.0.0 — first full release (0.1.x was an Open Beta, never on this repo).
+# Built on the Mac mini from a clean clone outside iCloud; signed, PACE-wrapped, packaged,
+# notarized and stapled by release_1.0.0.command run by the owner in Terminal.app
+# (same scripts as 0.1.1, version/path only). Free, no licence system.
+product:
+  id: novyra
+  name: StudioZIO Novyra
+  version: 1.0.0
+  release_tag: novyra-v1.0.0
+
+source:
+  repository: StudioZIO/StudioZIO-Novyra (private)
+  branch: main
+  commit: c17e41bc0b5c1193e78a39ee6c64ff97167092d6
+  pull_request: StudioZIO/StudioZIO-Novyra#1
+  dsp_changed_from_0_1_1: false
+  note: >-
+    1.0.0 changes from 0.1.1: version number, WAV import hardening (truncated /
+    streaming-size files keep their audio, sample rates outside 8-768 kHz and files
+    over 512 MB are refused). Audio scenarios 125/125 bit-identical.
+
+artifact:
+  filename: StudioZIO-Novyra-1.0.0.pkg
+  canonical_path: ~/Projects/StudioZIO-Novyra-1.0.0/release/1.0.0/StudioZIO-Novyra-1.0.0.pkg (Mac mini)
+  sha256: ee9effda369cc188681a2ea2beed6e1e831834a03b8c84e6067c4e412b0278ef
+  byte_size: 41138914
+  package_identifier: com.studiozio.novyra.pkg
+  status: CANONICAL
+
+formats:
+  au:
+    present: true
+    bundle: StudioZIO Novyra.component
+    executable: StudioZIO Novyra
+    destination: /Library/Audio/Plug-Ins/Components
+    architectures: [arm64, x86_64]
+    universal: true
+  vst3:
+    present: true
+    bundle: StudioZIO Novyra.vst3
+    executable: StudioZIO Novyra
+    destination: /Library/Audio/Plug-Ins/VST3
+    architectures: [arm64, x86_64]
+    universal: true
+  aax:
+    present: true
+    bundle: StudioZIO Novyra.aaxplugin
+    executable: StudioZIO Novyra
+    destination: /Library/Application Support/Avid/Audio/Plug-Ins
+    architectures: [arm64, x86_64]
+    universal: true
+  standalone:
+    present: true
+    bundle: StudioZIO Novyra.app
+    executable: StudioZIO Novyra
+    destination: /Applications
+    architectures: [arm64, x86_64]
+    universal: true
+
+architecture:
+  all_formats_identical: true
+  safe_product_wide_claim: Universal — Apple Silicon and Intel
+  minimum_macos: "11.0 (LC_BUILD_VERSION minos 11.0 on both slices, LSMinimumSystemVersion 11.0)"
+
+host_validation:
+  pro_tools:
+    validated: false
+    claim: AAX signed with PACE wraptool and verified statically; not opened in Pro Tools for 1.0.0.
+
+signing:
+  package: Developer ID Installer signed, Apple notarized, stapled
+  au: Developer ID signed, hardened runtime
+  vst3: Developer ID signed, hardened runtime
+  aax: Developer ID signed by PACE wraptool (wraptool verify OK), hardened runtime flags 0x0 as PACE applies
+  standalone: Developer ID signed, hardened runtime
+  notarization: Accepted, submission 4e9d5844-2e9b-4f73-8b6d-3f34c1b8cdec, log issues null
+  gatekeeper: accepted (Notarized Developer ID)
+  certificates_expire: 2027-02-01T22:12:15Z
+
+validation:
+  ctest: 2/2 PASS (novyra_tests, novyra_ui_stuck_keys)
+  cpu_macos: best 39.3% of one core (budget 50%)
+  auval: AU VALIDATION SUCCEEDED (aumu Nvra Szio, installed 1.0.0 / 0x10000)
+  pluginval: strictness 10 SUCCESS (VST3)
+  installed_cdhash_matches_signed_stage: true
+  uninstaller: Uninstall-StudioZIO-Novyra.command shipped outside the pkg, unchanged from 0.1.1
+
+windows_unsigned_build:
+  note: Not distributed. Windows code signing pending.
+  github_actions_run: StudioZIO/StudioZIO-Novyra run 47621045789 (windows-2022, same commit)
+  formats: VST3 + AAX + Standalone, FileVersion 1.0.0
+  pluginval: strictness 10 SUCCESS
+  vst3_validator: 47 passed, 0 failed
+  cpu_owner_pc: best 58.3% of one core on Ryzen 7 3700X (Windows budget 65%)
+
+publication_status:
+  capability_gate_passed: true
+  source_surfaces_synchronized: false
+  live_surfaces_verified: false
+  third_party_verified: false
