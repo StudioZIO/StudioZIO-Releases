@@ -1,0 +1,80 @@
+# StudioZIO De-Esser 1.0.0 for Windows: first Windows release. Same 1.0.0 plug-in code as the macOS release.
+# Windows binaries from the 7 October 2026 Windows build; source commit below. Signed on the owner's
+# Windows PC on 2026-12-10: AAX PACE-signed (wraptool 6.0.1, verify PASS); VST3, AAX, Standalone,
+# installer and uninstaller Authenticode-signed (SSL.com eSigner, CN=Mert Erkan, RFC 3161 timestamp);
+# installer built with Inno Setup 6.7.1 from exactly the signed payload inspected below.
+# Inspection: the signed payload the installer was built from was inspected (PE machine type,
+# Authenticode status, file version). The published installer was downloaded back from this release
+# and matched the SHA-256 below with a valid signature.
+product:
+  id: deesser
+  name: StudioZIO De-Esser
+  version: 1.0.0
+  release_tag: deesser-v1.0.0-windows
+  platform: windows
+
+source:
+  commit: b466aa6d1d66f930785fb06adcce68084b67d96e
+
+artifact:
+  filename: StudioZIO-De-Esser-1.0.0-Windows-x64.exe
+  sha256: 16c0b07579edc0bf11913ad86e5dd18c8d050961ce6756edebeca23a7052cd0f
+  byte_size: 5185704
+  installer_technology: Inno Setup 6.7.1
+  minimum_os: Windows 10, 64-bit (x64)
+
+formats:
+  au:
+    present: false
+  vst3:
+    present: true
+    bundle: StudioZIO De-Esser.vst3
+    executable: Contents/x86_64-win/StudioZIO De-Esser.vst3
+    destination: C:\Program Files\Common Files\VST3
+    architectures:
+      - x86_64
+    universal: false
+  aax:
+    present: true
+    bundle: StudioZIO De-Esser.aaxplugin
+    executable: Contents/x64/StudioZIO De-Esser.aaxplugin
+    destination: C:\Program Files\Common Files\Avid\Audio\Plug-Ins
+    architectures:
+      - x86_64
+    universal: false
+  standalone:
+    present: true
+    bundle: StudioZIO De-Esser.exe
+    executable: StudioZIO De-Esser.exe
+    destination: C:\Program Files\StudioZIO\StudioZIO De-Esser
+    architectures:
+      - x86_64
+    universal: false
+
+architecture:
+  all_formats_identical: true
+  safe_product_wide_claim: Windows x64
+
+host_validation:
+  pro_tools:
+    validated: false
+    claim: Pro Tools host validation on Windows not established
+
+signing:
+  package: Authenticode signed (SSL.com, CN=Mert Erkan), RFC 3161 timestamp
+  uninstaller: Authenticode signed
+  vst3: Authenticode signed
+  aax: PACE signed and Authenticode signed
+  standalone: Authenticode signed
+  notarization: not applicable
+
+payload_sha256:
+  vst3: 2d6c1d2f7f289cdb16ef405fba38ebdbc2645100a5da331196fdef57fd99fae9
+  aax: 607775dcf9b31516158ee0a07b0a759a45e6684d9d7877f47852e57f62655128
+  standalone: 24cd3b363019a7479960c41c4b3ee697fe0beec377f45ad2fd764d62d49e1d7c
+
+publication_status:
+  capability_gate_passed: true
+  source_surfaces_synchronized: false
+  live_surfaces_verified: false
+  third_party_verified: false

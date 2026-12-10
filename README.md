@@ -4,7 +4,7 @@ Official public release downloads for StudioZIO software.
 
 This repository is a binary-release registry, not a product source-code repository. StudioZIO product source repositories may be private. Installers are provided as GitHub Release assets and are not committed to this Git history.
 
-Where stated for an individual release, macOS installers are Developer ID signed and Apple notarized.
+Where stated for an individual release, macOS installers are Developer ID signed and Apple notarized, and Windows installers are Authenticode signed.
 
 ## Current releases
 
@@ -132,6 +132,46 @@ The Standalone app asks for microphone access and takes live input. The plug-ins
 - [`tempo-delay-v4.1.0-clean-packaging-2026.09.16`](https://github.com/StudioZIO/StudioZIO-Releases/releases/tag/tempo-delay-v4.1.0-clean-packaging-2026.09.16) (`StudioZIOTempoDelay-v4.1.0-macOS-arm64.pkg`, SHA-256 `fa16f0c9...`): 4.0.1 plug-ins in a 4.1.0 installer; the Standalone cannot request microphone access. Remains available.
 - [`tempo-delay-v4.0.1-aax-2026.09.10`](https://github.com/StudioZIO/StudioZIO-Releases/releases/tag/tempo-delay-v4.0.1-aax-2026.09.10) (`StudioZIOTempoDelay-v4.0.1-macOS-arm64-AAX.pkg`, SHA-256 `4e919c50...`): superseded packaging. Remains available.
 - [`tempo-delay-v4.0.1`](https://github.com/StudioZIO/StudioZIO-Releases/releases/tag/tempo-delay-v4.0.1) (`StudioZIOTempoDelay-v4.0.1-macOS-arm64.pkg`, SHA-256 `adae5102...`): remains available.
+
+## Windows releases
+
+Windows installers are Authenticode signed by the publisher "Mert Erkan" (SSL.com) and timestamped; the AAX plug-ins are also PACE signed. Each installs VST3, AAX and the Standalone application for Windows 10 or later, 64-bit (x64). Pro Tools host validation on Windows is not claimed.
+
+### StudioZIO Compressor 1.0.0 for Windows
+
+- Platform: Windows 10 or later, 64-bit (x64)
+- Formats: VST3 / AAX / Standalone
+- Installer: [`StudioZIO-Compressor-1.0.0-Windows-x64.exe`](https://github.com/StudioZIO/StudioZIO-Releases/releases/download/compressor-v1.0.0-windows/StudioZIO-Compressor-1.0.0-Windows-x64.exe)
+- SHA256: `86515462cf0823851346503b4d4db7b1bc965e33c192b24a7d9998dce4ff3474`
+- Release: [`compressor-v1.0.0-windows`](https://github.com/StudioZIO/StudioZIO-Releases/releases/tag/compressor-v1.0.0-windows)
+- Release truth: [`release-truth/compressor-1.0.0-windows.yaml`](https://github.com/StudioZIO/StudioZIO-Releases/blob/main/release-truth/compressor-1.0.0-windows.yaml)
+- Status: Authenticode signed and timestamped; AAX PACE signed
+
+### StudioZIO De-Esser 1.0.0 for Windows
+
+- Platform: Windows 10 or later, 64-bit (x64)
+- Formats: VST3 / AAX / Standalone
+- Installer: [`StudioZIO-De-Esser-1.0.0-Windows-x64.exe`](https://github.com/StudioZIO/StudioZIO-Releases/releases/download/deesser-v1.0.0-windows/StudioZIO-De-Esser-1.0.0-Windows-x64.exe)
+- SHA256: `16c0b07579edc0bf11913ad86e5dd18c8d050961ce6756edebeca23a7052cd0f`
+- Release: [`deesser-v1.0.0-windows`](https://github.com/StudioZIO/StudioZIO-Releases/releases/tag/deesser-v1.0.0-windows)
+- Release truth: [`release-truth/deesser-1.0.0-windows.yaml`](https://github.com/StudioZIO/StudioZIO-Releases/blob/main/release-truth/deesser-1.0.0-windows.yaml)
+- Status: Authenticode signed and timestamped; AAX PACE signed
+
+### StudioZIO Inflator 1.0.0 for Windows
+
+- Platform: Windows 10 or later, 64-bit (x64)
+- Formats: VST3 / AAX / Standalone
+- Installer: [`StudioZIO-Inflator-1.0.0-Windows-x64.exe`](https://github.com/StudioZIO/StudioZIO-Releases/releases/download/inflator-v1.0.0-windows/StudioZIO-Inflator-1.0.0-Windows-x64.exe)
+- SHA256: `9593a5d53224bd967066b55f5d9fa74c57ed21ddc27da988b897f60f5a2e1383`
+- Release: [`inflator-v1.0.0-windows`](https://github.com/StudioZIO/StudioZIO-Releases/releases/tag/inflator-v1.0.0-windows)
+- Release truth: [`release-truth/inflator-1.0.0-windows.yaml`](https://github.com/StudioZIO/StudioZIO-Releases/blob/main/release-truth/inflator-1.0.0-windows.yaml)
+- Status: Authenticode signed and timestamped; AAX PACE signed
+
+Verify a Windows download in PowerShell; the output must match the SHA256 above:
+
+```powershell
+Get-FileHash $env:USERPROFILE\Downloads\StudioZIO-Inflator-1.0.0-Windows-x64.exe
+```
 
 ## Release artifact immutability
 
