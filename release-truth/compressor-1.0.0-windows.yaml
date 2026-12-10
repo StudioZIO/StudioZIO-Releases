@@ -1,0 +1,80 @@
+# StudioZIO Compressor 1.0.0 for Windows: first Windows release. Same 1.0.0 plug-in code as the macOS release.
+# Windows binaries from the 7 October 2026 Windows build; source commit below. Signed on the owner's
+# Windows PC on 2026-12-10: AAX PACE-signed (wraptool 6.0.1, verify PASS); VST3, AAX, Standalone,
+# installer and uninstaller Authenticode-signed (SSL.com eSigner, CN=Mert Erkan, RFC 3161 timestamp);
+# installer built with Inno Setup 6.7.1 from exactly the signed payload inspected below.
+# Inspection: the signed payload the installer was built from was inspected (PE machine type,
+# Authenticode status, file version). The published installer was downloaded back from this release
+# and matched the SHA-256 below with a valid signature.
+product:
+  id: compressor
+  name: StudioZIO Compressor
+  version: 1.0.0
+  release_tag: compressor-v1.0.0-windows
+  platform: windows
+
+source:
+  commit: 8f9e854a90cc1595ef29f65fb2cd0408b464bdfb
+
+artifact:
+  filename: StudioZIO-Compressor-1.0.0-Windows-x64.exe
+  sha256: 86515462cf0823851346503b4d4db7b1bc965e33c192b24a7d9998dce4ff3474
+  byte_size: 5542304
+  installer_technology: Inno Setup 6.7.1
+  minimum_os: Windows 10, 64-bit (x64)
+
+formats:
+  au:
+    present: false
+  vst3:
+    present: true
+    bundle: StudioZIO Compressor.vst3
+    executable: Contents/x86_64-win/StudioZIO Compressor.vst3
+    destination: C:\Program Files\Common Files\VST3
+    architectures:
+      - x86_64
+    universal: false
+  aax:
+    present: true
+    bundle: StudioZIO Compressor.aaxplugin
+    executable: Contents/x64/StudioZIO Compressor.aaxplugin
+    destination: C:\Program Files\Common Files\Avid\Audio\Plug-Ins
+    architectures:
+      - x86_64
+    universal: false
+  standalone:
+    present: true
+    bundle: StudioZIO Compressor.exe
+    executable: StudioZIO Compressor.exe
+    destination: C:\Program Files\StudioZIO\StudioZIO Compressor
+    architectures:
+      - x86_64
+    universal: false
+
+architecture:
+  all_formats_identical: true
+  safe_product_wide_claim: Windows x64
+
+host_validation:
+  pro_tools:
+    validated: false
+    claim: Pro Tools host validation on Windows not established
+
+signing:
+  package: Authenticode signed (SSL.com, CN=Mert Erkan), RFC 3161 timestamp
+  uninstaller: Authenticode signed
+  vst3: Authenticode signed
+  aax: PACE signed and Authenticode signed
+  standalone: Authenticode signed
+  notarization: not applicable
+
+payload_sha256:
+  vst3: b0f57f60349a7b9ff591652c136922bfa12b4dfac8f67e02966d71be187b6ee3
+  aax: 794af7ac9114b920b9a5e8ab88a9d698c54ed59022bdc3ec111f695e30ad38b5
+  standalone: 4ac9d200f8753b4cb91ff97321a72a51a16b645d68e7d87c521ff7287163bc8e
+
+publication_status:
+  capability_gate_passed: true
+  source_surfaces_synchronized: false
+  live_surfaces_verified: false
+  third_party_verified: false
