@@ -135,7 +135,7 @@ The Standalone app asks for microphone access and takes live input. The plug-ins
 
 ## Windows releases
 
-Windows installers are Authenticode signed by the publisher "Mert Erkan" (SSL.com) and timestamped; the AAX plug-ins are also PACE signed. Each installs VST3, AAX and the Standalone application for Windows 10 or later, 64-bit (x64). Pro Tools host validation on Windows is not claimed.
+Windows installers are Authenticode signed by the publisher "Mert Erkan" (SSL.com) and timestamped; the AAX plug-ins are also PACE signed. Each installs VST3, AAX and the Standalone application for Windows 10 or later, 64-bit (x64). AAX validated in Pro Tools on Windows.
 
 ### StudioZIO Compressor 1.0.0 for Windows
 
@@ -145,7 +145,7 @@ Windows installers are Authenticode signed by the publisher "Mert Erkan" (SSL.co
 - SHA256: `86515462cf0823851346503b4d4db7b1bc965e33c192b24a7d9998dce4ff3474`
 - Release: [`compressor-v1.0.0-windows`](https://github.com/StudioZIO/StudioZIO-Releases/releases/tag/compressor-v1.0.0-windows)
 - Release truth: [`release-truth/compressor-1.0.0-windows.yaml`](https://github.com/StudioZIO/StudioZIO-Releases/blob/main/release-truth/compressor-1.0.0-windows.yaml)
-- Status: Authenticode signed and timestamped; AAX PACE signed
+- Status: Authenticode signed and timestamped; AAX PACE signed; AAX validated in Pro Tools
 
 ### StudioZIO De-Esser 1.0.0 for Windows
 
@@ -155,7 +155,7 @@ Windows installers are Authenticode signed by the publisher "Mert Erkan" (SSL.co
 - SHA256: `16c0b07579edc0bf11913ad86e5dd18c8d050961ce6756edebeca23a7052cd0f`
 - Release: [`deesser-v1.0.0-windows`](https://github.com/StudioZIO/StudioZIO-Releases/releases/tag/deesser-v1.0.0-windows)
 - Release truth: [`release-truth/deesser-1.0.0-windows.yaml`](https://github.com/StudioZIO/StudioZIO-Releases/blob/main/release-truth/deesser-1.0.0-windows.yaml)
-- Status: Authenticode signed and timestamped; AAX PACE signed
+- Status: Authenticode signed and timestamped; AAX PACE signed; AAX validated in Pro Tools
 
 ### StudioZIO Inflator 1.0.0 for Windows
 
@@ -165,7 +165,7 @@ Windows installers are Authenticode signed by the publisher "Mert Erkan" (SSL.co
 - SHA256: `9593a5d53224bd967066b55f5d9fa74c57ed21ddc27da988b897f60f5a2e1383`
 - Release: [`inflator-v1.0.0-windows`](https://github.com/StudioZIO/StudioZIO-Releases/releases/tag/inflator-v1.0.0-windows)
 - Release truth: [`release-truth/inflator-1.0.0-windows.yaml`](https://github.com/StudioZIO/StudioZIO-Releases/blob/main/release-truth/inflator-1.0.0-windows.yaml)
-- Status: Authenticode signed and timestamped; AAX PACE signed
+- Status: Authenticode signed and timestamped; AAX PACE signed; AAX validated in Pro Tools
 
 Verify a Windows download in PowerShell; the output must match the SHA256 above:
 
