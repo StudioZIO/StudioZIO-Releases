@@ -6,6 +6,8 @@ This repository is a binary-release registry, not a product source-code reposito
 
 Where stated for an individual release, macOS installers are Developer ID signed and Apple notarized, and Windows installers are Authenticode signed.
 
+Product pages, documentation and the full catalog: <https://www.studiozio.tech/>
+
 ## Current releases
 
 ### StudioZIO Everything 1.0.3
@@ -24,6 +26,19 @@ One installer for all seven StudioZIO products: Mastering Suite 2.1.1, Tempo Del
 **Earlier releases (superseded — do not use):**
 - [`everything-v1.0.2`](https://github.com/StudioZIO/StudioZIO-Releases/releases/tag/everything-v1.0.2) (`StudioZIO-Everything-1.0.2.pkg`, SHA-256 `9a51e776...`): includes Tempo Delay 4.0.1, whose Standalone cannot request microphone access. Remains available.
 - [`everything-v1.0.0`](https://github.com/StudioZIO/StudioZIO-Releases/releases/tag/everything-v1.0.0) (`StudioZIO-Everything-1.0.0.pkg`, SHA-256 `0f148ecd...`): includes Maximizer 1.0.2; on Intel Macs and macOS 11, deselect Tempo Delay in its Customize panel. Remains available.
+
+### StudioZIO Novyra 1.0.0
+
+- Platform: macOS 11.0 or later
+- Architecture: Universal — Apple Silicon and Intel
+- Formats: AU / VST3 / AAX / Standalone
+- Installer: [`StudioZIO-Novyra-1.0.0.pkg`](https://github.com/StudioZIO/StudioZIO-Releases/releases/download/novyra-v1.0.0/StudioZIO-Novyra-1.0.0.pkg)
+- SHA256: `ee9effda369cc188681a2ea2beed6e1e831834a03b8c84e6067c4e412b0278ef`
+- Release: [`novyra-v1.0.0`](https://github.com/StudioZIO/StudioZIO-Releases/releases/tag/novyra-v1.0.0)
+- Release truth: [`release-truth/novyra-1.0.0.yaml`](https://github.com/StudioZIO/StudioZIO-Releases/blob/main/release-truth/novyra-1.0.0.yaml)
+- Status: Developer ID signed, Apple notarized and stapled
+
+Pro Tools host validation is not claimed for this release.
 
 ### StudioZIO De-Esser 1.0.0
 
