@@ -64,8 +64,13 @@ release_pipeline:
 
 artifact:
   filename: StudioZIOTempoDelay-v4.0.3-macOS-arm64.pkg
-  sha256: 6ba310fadf4435a2929675035298b27da534d7215e2370c6b50075ab52d60330
-  byte_size: 15847757
+  sha256: 966e033790497eb410230b75eb9365060a3acbeb00fd003a7e5eb16fccd98a16
+  byte_size: 15847945
+  resigned_2026_12_12:
+    reason: installer re-signed with the renewed Developer ID Installer certificate (G2 intermediate), notarized and stapled again; old certificate expires 2027-02-01
+    contents_unchanged: true
+    previous_sha256: 6ba310fadf4435a2929675035298b27da534d7215e2370c6b50075ab52d60330
+    previous_byte_size: 15847757
   pre_notarization_sha256: c369b212b7c1ff32efa648d389754a5ea97240d9bba1e40e36dde18e1fd8abb5
   status: CANONICAL
 

@@ -9,8 +9,13 @@ product:
 
 artifact:
   filename: StudioZIO-De-Esser-1.0.0.pkg
-  sha256: 698a5c45dc530b97bd4fc3c9f6e401bf4cbb414a435ff1d4235f6afa66e661f2
-  byte_size: 14603727
+  sha256: 1577b546739699bae459a1231af08ed3c53a248305c4ad0d61e4ee2de3c5a8b0
+  byte_size: 14603955
+  resigned_2026_12_12:
+    reason: installer re-signed with the renewed Developer ID Installer certificate (G2 intermediate), notarized and stapled again; old certificate expires 2027-02-01
+    contents_unchanged: true
+    previous_sha256: 698a5c45dc530b97bd4fc3c9f6e401bf4cbb414a435ff1d4235f6afa66e661f2
+    previous_byte_size: 14603727
   status: CANONICAL
 
 formats:

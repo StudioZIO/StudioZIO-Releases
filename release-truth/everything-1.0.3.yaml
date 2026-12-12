@@ -45,8 +45,13 @@ release_pipeline:
 artifact:
   filename: StudioZIO-Everything-1.0.3.pkg
   path: /Users/mert/StudioZIO-Verification/Canonical-Releases/Everything-1.0.3/StudioZIO-Everything-1.0.3.pkg
-  sha256: 71b1f432463cc3659d2e810c7300282ac17b391cfd265c8eb461f80af08a1436
-  byte_size: 169176439
+  sha256: bbcbe2c952ea799fe47ac102ad2e65f09c15404a12480d73451e422056296e40
+  byte_size: 169176802
+  resigned_2026_12_12:
+    reason: installer re-signed with the renewed Developer ID Installer certificate (G2 intermediate), notarized and stapled again; old certificate expires 2027-02-01
+    contents_unchanged: true
+    previous_sha256: 71b1f432463cc3659d2e810c7300282ac17b391cfd265c8eb461f80af08a1436
+    previous_byte_size: 169176439
   pre_notarization_sha256: c3f7beb19f9d62769d4c8a32709886f811a730d591043cb55dec0daf34f1e6fe
   status: CANONICAL
 signing:
