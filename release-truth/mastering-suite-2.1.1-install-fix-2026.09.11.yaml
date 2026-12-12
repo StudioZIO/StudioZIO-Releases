@@ -6,8 +6,13 @@ product:
 
 artifact:
   filename: StudioZIO-Mastering-Suite-2.1.1.pkg
-  sha256: b054098c4f6565e5e469efd41554425d468830a001c9d4c531e72ab8c50f4cf1
-  byte_size: 20680791
+  sha256: 92ab00f7307ad1458d316beaca1eac0b4194df0494392c64c591e54e32812cff
+  byte_size: 20680995
+  resigned_2026_12_12:
+    reason: installer re-signed with the renewed Developer ID Installer certificate (G2 intermediate), notarized and stapled again; old certificate expires 2027-02-01
+    contents_unchanged: true
+    previous_sha256: b054098c4f6565e5e469efd41554425d468830a001c9d4c531e72ab8c50f4cf1
+    previous_byte_size: 20680791
 
 formats:
   au:

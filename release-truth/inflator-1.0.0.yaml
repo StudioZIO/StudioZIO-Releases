@@ -6,8 +6,13 @@ product:
 
 artifact:
   filename: StudioZIO-Inflator-1.0.0.pkg
-  sha256: c138a979cb80bd04b755ab4c308a1b0dc8ccad518d6483076e2b8a3ba05fabde
-  byte_size: 31895065
+  sha256: e5366faba0a057941c8701ac1b91d9167e6c83519438d5e49573b5e4af9d31bb
+  byte_size: 31895292
+  resigned_2026_12_12:
+    reason: installer re-signed with the renewed Developer ID Installer certificate (G2 intermediate), notarized and stapled again; old certificate expires 2027-02-01
+    contents_unchanged: true
+    previous_sha256: c138a979cb80bd04b755ab4c308a1b0dc8ccad518d6483076e2b8a3ba05fabde
+    previous_byte_size: 31895065
 
 formats:
   au:

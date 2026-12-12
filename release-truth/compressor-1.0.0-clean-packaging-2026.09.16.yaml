@@ -25,8 +25,13 @@ product:
 
 artifact:
   filename: StudioZIO-Compressor-1.0.0.pkg
-  sha256: 96c9d4cccefc918ffef47b094464da901be742778b4fc6e97145ddcfa11d37bc
-  byte_size: 27246260
+  sha256: 4e179204c3ab05de2890f9f56040fbb26b6f0e8e4cc7311f07f0e8c7733e3649
+  byte_size: 27246484
+  resigned_2026_12_12:
+    reason: installer re-signed with the renewed Developer ID Installer certificate (G2 intermediate), notarized and stapled again; old certificate expires 2027-02-01
+    contents_unchanged: true
+    previous_sha256: 96c9d4cccefc918ffef47b094464da901be742778b4fc6e97145ddcfa11d37bc
+    previous_byte_size: 27246260
   status: CANONICAL
   local_path: /Users/mert/StudioZIO-Verification/Canonical-Releases/Compressor-1.0.0-clean-packaging-2026.09.16/StudioZIO-Compressor-1.0.0.pkg
 

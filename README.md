@@ -16,7 +16,7 @@ Product pages, documentation and the full catalog: <https://www.studiozio.tech/>
 - Architecture: Universal — Apple Silicon and Intel, except Tempo Delay, which is Apple Silicon only
 - Formats: AU / VST3 / AAX / Standalone for every included product
 - Installer: [`StudioZIO-Everything-1.0.3.pkg`](https://github.com/StudioZIO/StudioZIO-Releases/releases/download/everything-v1.0.3/StudioZIO-Everything-1.0.3.pkg)
-- SHA256: `71b1f432463cc3659d2e810c7300282ac17b391cfd265c8eb461f80af08a1436`
+- SHA256: `bbcbe2c952ea799fe47ac102ad2e65f09c15404a12480d73451e422056296e40`
 - Release: [`everything-v1.0.3`](https://github.com/StudioZIO/StudioZIO-Releases/releases/tag/everything-v1.0.3)
 - Release truth: [`release-truth/everything-1.0.3.yaml`](https://github.com/StudioZIO/StudioZIO-Releases/blob/main/release-truth/everything-1.0.3.yaml)
 - Status: Developer ID signed, Apple notarized and stapled
@@ -33,7 +33,7 @@ One installer for all seven StudioZIO products: Mastering Suite 2.1.1, Tempo Del
 - Architecture: Universal — Apple Silicon and Intel
 - Formats: AU / VST3 / AAX / Standalone
 - Installer: [`StudioZIO-Novyra-1.0.0.pkg`](https://github.com/StudioZIO/StudioZIO-Releases/releases/download/novyra-v1.0.0/StudioZIO-Novyra-1.0.0.pkg)
-- SHA256: `ee9effda369cc188681a2ea2beed6e1e831834a03b8c84e6067c4e412b0278ef`
+- SHA256: `de78dbb4cd9bd64971112b1d38224108c96b0ff0d8563176fdcd7c6678a67170`
 - Release: [`novyra-v1.0.0`](https://github.com/StudioZIO/StudioZIO-Releases/releases/tag/novyra-v1.0.0)
 - Release truth: [`release-truth/novyra-1.0.0.yaml`](https://github.com/StudioZIO/StudioZIO-Releases/blob/main/release-truth/novyra-1.0.0.yaml)
 - Status: Developer ID signed, Apple notarized and stapled
@@ -46,7 +46,7 @@ Pro Tools host validation is not claimed for this release.
 - Architecture: Universal — Apple Silicon and Intel
 - Formats: AU / VST3 / AAX / Standalone
 - Installer: [`StudioZIO-De-Esser-1.0.0.pkg`](https://github.com/StudioZIO/StudioZIO-Releases/releases/download/deesser-v1.0.0/StudioZIO-De-Esser-1.0.0.pkg)
-- SHA256: `698a5c45dc530b97bd4fc3c9f6e401bf4cbb414a435ff1d4235f6afa66e661f2`
+- SHA256: `1577b546739699bae459a1231af08ed3c53a248305c4ad0d61e4ee2de3c5a8b0`
 - Release: [`deesser-v1.0.0`](https://github.com/StudioZIO/StudioZIO-Releases/releases/tag/deesser-v1.0.0)
 - Release truth: [`release-truth/deesser-1.0.0.yaml`](https://github.com/StudioZIO/StudioZIO-Releases/blob/main/release-truth/deesser-1.0.0.yaml)
 - Status: Developer ID signed, Apple notarized and stapled; AAX validated in Pro Tools
@@ -57,7 +57,7 @@ Pro Tools host validation is not claimed for this release.
 - Architecture: Universal — Apple Silicon and Intel
 - Formats: AU / VST3 / AAX / Standalone
 - Installer: [`StudioZIO-Compressor-1.0.0.pkg`](https://github.com/StudioZIO/StudioZIO-Releases/releases/download/compressor-v1.0.0-clean-packaging-2026.09.16/StudioZIO-Compressor-1.0.0.pkg)
-- SHA256: `96c9d4cccefc918ffef47b094464da901be742778b4fc6e97145ddcfa11d37bc`
+- SHA256: `4e179204c3ab05de2890f9f56040fbb26b6f0e8e4cc7311f07f0e8c7733e3649`
 - Release: [`compressor-v1.0.0-clean-packaging-2026.09.16`](https://github.com/StudioZIO/StudioZIO-Releases/releases/tag/compressor-v1.0.0-clean-packaging-2026.09.16)
 - Release truth: [`release-truth/compressor-1.0.0-clean-packaging-2026.09.16.yaml`](https://github.com/StudioZIO/StudioZIO-Releases/blob/main/release-truth/compressor-1.0.0-clean-packaging-2026.09.16.yaml)
 - Status: Developer ID signed, Apple notarized and stapled
@@ -73,7 +73,7 @@ Same 1.0.0 plug-in code as the first release, repackaged by the canonical pipeli
 - Architecture: Universal — Apple Silicon and Intel
 - Formats: AU / VST3 / AAX / Standalone
 - Installer: `StudioZIO-Mastering-Suite-2.1.1.pkg`
-- SHA256: `b054098c4f6565e5e469efd41554425d468830a001c9d4c531e72ab8c50f4cf1`
+- SHA256: `92ab00f7307ad1458d316beaca1eac0b4194df0494392c64c591e54e32812cff`
 - Release: [`mastering-suite-v2.1.1-install-fix-2026.09.11`](https://github.com/StudioZIO/StudioZIO-Releases/releases/tag/mastering-suite-v2.1.1-install-fix-2026.09.11)
 - Status: AAX validated in Pro Tools
 - Product site: <https://studioziomasteringsuite.vercel.app/>
@@ -96,7 +96,7 @@ unchanged.
 - Architecture: Universal — Apple Silicon and Intel
 - Formats: AU / VST3 / AAX / Standalone
 - Installer: [`StudioZIO-Maximizer-1.0.3.pkg`](https://github.com/StudioZIO/StudioZIO-Releases/releases/download/maximizer-v1.0.3/StudioZIO-Maximizer-1.0.3.pkg)
-- SHA256: `d589be77a2d72355a86a2bd2b7d5ea70dcd9d2b5871ec61c6960e5754abecc50`
+- SHA256: `cbe3f7c076e5fffe807be14d462ac208dfcebbbccbdf8753184b2a2a525ea63f`
 - Release: [`maximizer-v1.0.3`](https://github.com/StudioZIO/StudioZIO-Releases/releases/tag/maximizer-v1.0.3)
 - Release truth: [`release-truth/maximizer-1.0.3.yaml`](https://github.com/StudioZIO/StudioZIO-Releases/blob/main/release-truth/maximizer-1.0.3.yaml)
 - Status: Developer ID signed, Apple notarized and stapled
@@ -113,7 +113,7 @@ Fixes Standalone microphone/live-input permission on macOS; the Standalone now u
 - Architecture: Universal — Apple Silicon and Intel
 - Formats: AU / VST3 / AAX / Standalone
 - Installer: `StudioZIO-Inflator-1.0.0.pkg`
-- SHA256: `c138a979cb80bd04b755ab4c308a1b0dc8ccad518d6483076e2b8a3ba05fabde`
+- SHA256: `e5366faba0a057941c8701ac1b91d9167e6c83519438d5e49573b5e4af9d31bb`
 - Release: [`inflator-v1.0.0`](https://github.com/StudioZIO/StudioZIO-Releases/releases/tag/inflator-v1.0.0)
 - Status: Developer ID signed and Apple notarized
 
@@ -125,7 +125,7 @@ Pro Tools host validation is not claimed for this release.
 - Architecture: Universal — Apple Silicon and Intel
 - Formats: AU / VST3 / AAX / Standalone
 - Installer: [`StudioZIO-Mixrack-1.0.0.pkg`](https://github.com/StudioZIO/StudioZIO-Releases/releases/download/mixrack-v1.0.0/StudioZIO-Mixrack-1.0.0.pkg)
-- SHA256: `9452403bf1150bd4188cbfe550f1ad0840087c68fe0b56f5036f08e17b4a4fda`
+- SHA256: `1c34b131689a54c40144e789faaee96f4abcf0d1caa1a45261e17af091a202ff`
 - Release: [`mixrack-v1.0.0`](https://github.com/StudioZIO/StudioZIO-Releases/releases/tag/mixrack-v1.0.0)
 - Release truth: [`release-truth/mixrack-1.0.0.yaml`](https://github.com/StudioZIO/StudioZIO-Releases/blob/main/release-truth/mixrack-1.0.0.yaml)
 - Status: Developer ID signed, Apple notarized and stapled
@@ -136,7 +136,7 @@ Pro Tools host validation is not claimed for this release.
 - Architecture: Apple Silicon (arm64) only — no Intel build
 - Formats: AU / VST3 / AAX / Standalone
 - Installer: [`StudioZIOTempoDelay-v4.0.3-macOS-arm64.pkg`](https://github.com/StudioZIO/StudioZIO-Releases/releases/download/tempo-delay-v4.0.3/StudioZIOTempoDelay-v4.0.3-macOS-arm64.pkg)
-- SHA256: `6ba310fadf4435a2929675035298b27da534d7215e2370c6b50075ab52d60330`
+- SHA256: `966e033790497eb410230b75eb9365060a3acbeb00fd003a7e5eb16fccd98a16`
 - Release: [`tempo-delay-v4.0.3`](https://github.com/StudioZIO/StudioZIO-Releases/releases/tag/tempo-delay-v4.0.3)
 - Release truth: [`release-truth/tempo-delay-4.0.3.yaml`](https://github.com/StudioZIO/StudioZIO-Releases/blob/main/release-truth/tempo-delay-4.0.3.yaml)
 - Status: Developer ID signed, Apple notarized and stapled

@@ -34,8 +34,13 @@ source:
 artifact:
   filename: StudioZIO-Maximizer-1.0.3.pkg
   canonical_path: ~/StudioZIO-Verification/Canonical-Releases/Maximizer-1.0.3/StudioZIO-Maximizer-1.0.3.pkg
-  sha256: d589be77a2d72355a86a2bd2b7d5ea70dcd9d2b5871ec61c6960e5754abecc50
-  byte_size: 27109849
+  sha256: cbe3f7c076e5fffe807be14d462ac208dfcebbbccbdf8753184b2a2a525ea63f
+  byte_size: 27110077
+  resigned_2026_12_12:
+    reason: installer re-signed with the renewed Developer ID Installer certificate (G2 intermediate), notarized and stapled again; old certificate expires 2027-02-01
+    contents_unchanged: true
+    previous_sha256: d589be77a2d72355a86a2bd2b7d5ea70dcd9d2b5871ec61c6960e5754abecc50
+    previous_byte_size: 27109849
   package_identifier: com.studiozio.maximizer.pkg
   status: CANONICAL
 

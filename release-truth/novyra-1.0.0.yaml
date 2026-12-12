@@ -22,8 +22,13 @@ source:
 artifact:
   filename: StudioZIO-Novyra-1.0.0.pkg
   canonical_path: ~/Projects/StudioZIO-Novyra-1.0.0/release/1.0.0/StudioZIO-Novyra-1.0.0.pkg (Mac mini)
-  sha256: ee9effda369cc188681a2ea2beed6e1e831834a03b8c84e6067c4e412b0278ef
-  byte_size: 41138914
+  sha256: de78dbb4cd9bd64971112b1d38224108c96b0ff0d8563176fdcd7c6678a67170
+  byte_size: 41139131
+  resigned_2026_12_12:
+    reason: installer re-signed with the renewed Developer ID Installer certificate (G2 intermediate), notarized and stapled again; old certificate expires 2027-02-01
+    contents_unchanged: true
+    previous_sha256: ee9effda369cc188681a2ea2beed6e1e831834a03b8c84e6067c4e412b0278ef
+    previous_byte_size: 41138914
   package_identifier: com.studiozio.novyra.pkg
   status: CANONICAL
 
